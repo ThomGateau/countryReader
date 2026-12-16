@@ -1,0 +1,608 @@
+[
+  {
+    "numero": "01",
+    "departement": "Ain",
+    "prefecture": "Bourg-en-Bresse",
+    "region": "Rhône-Alpes / Auvergne-Rhône-Alpes"
+  },
+  {
+    "numero": "02",
+    "departement": "Aisne",
+    "prefecture": "Laon",
+    "region": "Picardie / Hauts-de-France"
+  },
+  {
+    "numero": "03",
+    "departement": "Allier",
+    "prefecture": "Moulins",
+    "region": "Auvergne / Auvergne-Rhône-Alpes"
+  },
+  {
+    "numero": "04",
+    "departement": "Alpes de Haute-Provence",
+    "prefecture": "Digne-les-Bains",
+    "region": "Provence-Alpes-Côte d'Azur"
+  },
+  {
+    "numero": "05",
+    "departement": "Hautes-Alpes",
+    "prefecture": "Gap",
+    "region": "Provence-Alpes-Côte d'Azur"
+  },
+  {
+    "numero": "06",
+    "departement": "Alpes-Maritimes",
+    "prefecture": "Nice",
+    "region": "Provence-Alpes-Côte d'Azur"
+  },
+  {
+    "numero": "07",
+    "departement": "Ardêche",
+    "prefecture": "Privas",
+    "region": "Rhône-Alpes / Auvergne-Rhône-Alpes"
+  },
+  {
+    "numero": "08",
+    "departement": "Ardennes",
+    "prefecture": "Charleville-Mézières",
+    "region": "Champagne-Ardenne / Grand-Est"
+  },
+  {
+    "numero": "09",
+    "departement": "Ariège",
+    "prefecture": "Foix",
+    "region": "Midi-Pyrénées / Occitanie"
+  },
+  {
+    "numero": "10",
+    "departement": "Aube",
+    "prefecture": "Troyes",
+    "region": "Champagne-Ardenne / Grand-Est"
+  },
+  {
+    "numero": "11",
+    "departement": "Aude",
+    "prefecture": "Carcassonne",
+    "region": "Languedoc-Roussillon / Occitanie"
+  },
+  {
+    "numero": "12",
+    "departement": "Aveyron",
+    "prefecture": "Rodez",
+    "region": "Midi-Pyrénées / Occitanie"
+  },
+  {
+    "numero": "13",
+    "departement": "Bouches-du-Rhône",
+    "prefecture": "Marseille",
+    "region": "Provence-Alpes-Côte d'Azur"
+  },
+  {
+    "numero": "14",
+    "departement": "Calvados",
+    "prefecture": "Caen",
+    "region": "Basse-Normandie / Normandie"
+  },
+  {
+    "numero": "15",
+    "departement": "Cantal",
+    "prefecture": "Aurillac",
+    "region": "Auvergne / Auvergne-Rhône-Alpes"
+  },
+  {
+    "numero": "16",
+    "departement": "Charente",
+    "prefecture": "Angoulême",
+    "region": "Poitou-Charentes / Aquitaine-Limousin-Poitou-Charentes"
+  },
+  {
+    "numero": "17",
+    "departement": "Charente-Maritime",
+    "prefecture": "La Rochelle",
+    "region": "Poitou-Charentes / Aquitaine-Limousin-Poitou-Charentes"
+  },
+  {
+    "numero": "18",
+    "departement": "Cher",
+    "prefecture": "Bourges",
+    "region": "Centre"
+  },
+  {
+    "numero": "19",
+    "departement": "Corrèze",
+    "prefecture": "Tulle",
+    "region": "Limousin / Aquitaine-Limousin-Poitou-Charentes"
+  },
+  {
+    "numero": "2A",
+    "departement": "Corse-du-Sud",
+    "prefecture": "Ajaccio",
+    "region": "Corse"
+  },
+  {
+    "numero": "2B",
+    "departement": "Haute-Corse",
+    "prefecture": "Bastia",
+    "region": "Corse"
+  },
+  {
+    "numero": "21",
+    "departement": "Côte-d'Or",
+    "prefecture": "Dijon",
+    "region": "Bourgogne / Bourgogne-Franche-Comté-Dijon"
+  },
+  {
+    "numero": "22",
+    "departement": "Côtes d'Armor",
+    "prefecture": "St-Brieuc",
+    "region": "Bretagne"
+  },
+  {
+    "numero": "23",
+    "departement": "Creuse",
+    "prefecture": "Guéret",
+    "region": "Limousin / Aquitaine-Limousin-Poitou-Charentes"
+  },
+  {
+    "numero": "24",
+    "departement": "Dordogne",
+    "prefecture": "Périgueux",
+    "region": "Aquitaine / Aquitaine-Limousin-Poitou-Charentes"
+  },
+  {
+    "numero": "25",
+    "departement": "Doubs",
+    "prefecture": "Besançon",
+    "region": "Franche-Comté / Bourgogne-Franche-Comté-Dijon"
+  },
+  {
+    "numero": "26",
+    "departement": "Drôme",
+    "prefecture": "Valence",
+    "region": "Rhône-Alpes / Auvergne-Rhône-Alpes"
+  },
+  {
+    "numero": "27",
+    "departement": "Eure",
+    "prefecture": "Évreux",
+    "region": "Haute-Normandie / Normandie"
+  },
+  {
+    "numero": "28",
+    "departement": "Eure-et-Loir",
+    "prefecture": "Chartres",
+    "region": "Centre"
+  },
+  {
+    "numero": "29",
+    "departement": "Finistère",
+    "prefecture": "Quimper",
+    "region": "Bretagne"
+  },
+  {
+    "numero": "30",
+    "departement": "Gard",
+    "prefecture": "Nîmes",
+    "region": "Languedoc-Roussillon / Occitanie"
+  },
+  {
+    "numero": "31",
+    "departement": "Haute-Garonne",
+    "prefecture": "Toulouse",
+    "region": "Midi-Pyrénées / Occitanie"
+  },
+  {
+    "numero": "32",
+    "departement": "Gers",
+    "prefecture": "Auch",
+    "region": "Midi-Pyrénées / Occitanie"
+  },
+  {
+    "numero": "33",
+    "departement": "Gironde",
+    "prefecture": "Bordeaux",
+    "region": "Aquitaine / Aquitaine-Limousin-Poitou-Charentes"
+  },
+  {
+    "numero": "34",
+    "departement": "Hérault",
+    "prefecture": "Montpellier",
+    "region": "Languedoc-Roussillon / Occitanie"
+  },
+  {
+    "numero": "35",
+    "departement": "Îlle-et-Vilaine",
+    "prefecture": "Rennes",
+    "region": "Bretagne"
+  },
+  {
+    "numero": "36",
+    "departement": "Indre",
+    "prefecture": "Châteauroux",
+    "region": "Centre"
+  },
+  {
+    "numero": "37",
+    "departement": "Indre-et-Loire",
+    "prefecture": "Tours",
+    "region": "Centre"
+  },
+  {
+    "numero": "38",
+    "departement": "Isère",
+    "prefecture": "Grenoble",
+    "region": "Rhône-Alpes / Auvergne-Rhône-Alpes"
+  },
+  {
+    "numero": "39",
+    "departement": "Jura",
+    "prefecture": "Lons-le-Saunier",
+    "region": "Franche-Comté / Bourgogne-Franche-Comté-Dijon"
+  },
+  {
+    "numero": "40",
+    "departement": "Landes",
+    "prefecture": "Mont-de-Marsan",
+    "region": "Aquitaine / Aquitaine-Limousin-Poitou-Charentes"
+  },
+  {
+    "numero": "41",
+    "departement": "Loir-et-Cher",
+    "prefecture": "Blois",
+    "region": "Centre"
+  },
+  {
+    "numero": "42",
+    "departement": "Loire",
+    "prefecture": "Saint-Étienne",
+    "region": "Rhône-Alpes / Auvergne-Rhône-Alpes"
+  },
+  {
+    "numero": "43",
+    "departement": "Haute-Loire",
+    "prefecture": "Le Puy-en-Velay",
+    "region": "Auvergne / Auvergne-Rhône-Alpes"
+  },
+  {
+    "numero": "44",
+    "departement": "Loire-Atlantique",
+    "prefecture": "Nantes",
+    "region": "Pays de la Loire"
+  },
+  {
+    "numero": "45",
+    "departement": "Loiret",
+    "prefecture": "Orléans",
+    "region": "Centre"
+  },
+  {
+    "numero": "46",
+    "departement": "Lot",
+    "prefecture": "Cahors",
+    "region": "Midi-Pyrénées / Occitanie"
+  },
+  {
+    "numero": "47",
+    "departement": "Lot-et-Garonne",
+    "prefecture": "Agen",
+    "region": "Aquitaine / Aquitaine-Limousin-Poitou-Charentes"
+  },
+  {
+    "numero": "48",
+    "departement": "Lozère",
+    "prefecture": "Mende",
+    "region": "Languedoc-Roussillon / Occitanie"
+  },
+  {
+    "numero": "49",
+    "departement": "Maine-et-Loire",
+    "prefecture": "Angers",
+    "region": "Pays de la Loire"
+  },
+  {
+    "numero": "50",
+    "departement": "Manche",
+    "prefecture": "Saint-Lô",
+    "region": "Basse-Normandie / Normandie"
+  },
+  {
+    "numero": "51",
+    "departement": "Marne",
+    "prefecture": "Châlons-en-Champagne",
+    "region": "Champagne-Ardenne / Grand-Est"
+  },
+  {
+    "numero": "52",
+    "departement": "Haute-Marne",
+    "prefecture": "Chaumont",
+    "region": "Champagne-Ardenne / Grand-Est"
+  },
+  {
+    "numero": "53",
+    "departement": "Mayenne",
+    "prefecture": "Laval",
+    "region": "Pays de la Loire"
+  },
+  {
+    "numero": "54",
+    "departement": "Meurthe-et-Moselle",
+    "prefecture": "Nancy",
+    "region": "Lorraine / Grand-Est"
+  },
+  {
+    "numero": "55",
+    "departement": "Meuse",
+    "prefecture": "Bar-le-Duc",
+    "region": "Lorraine / Grand-Est"
+  },
+  {
+    "numero": "56",
+    "departement": "Morbihan",
+    "prefecture": "Vannes",
+    "region": "Bretagne"
+  },
+  {
+    "numero": "57",
+    "departement": "Moselle",
+    "prefecture": "Metz",
+    "region": "Lorraine / Grand-Est"
+  },
+  {
+    "numero": "58",
+    "departement": "Nièvre",
+    "prefecture": "Nevers",
+    "region": "Bourgogne / Bourgogne-Franche-Comté-Dijon"
+  },
+  {
+    "numero": "59",
+    "departement": "Nord",
+    "prefecture": "Lille",
+    "region": "Nord-Pas-de-Calais / Hauts-de-France"
+  },
+  {
+    "numero": "60",
+    "departement": "Oise",
+    "prefecture": "Beauvais",
+    "region": "Picardie / Hauts-de-France"
+  },
+  {
+    "numero": "61",
+    "departement": "Orne",
+    "prefecture": "Alençon",
+    "region": "Basse-Normandie / Normandie"
+  },
+  {
+    "numero": "62",
+    "departement": "Pas-de-Calais",
+    "prefecture": "Arras",
+    "region": "Nord-Pas-de-Calais / Hauts-de-France"
+  },
+  {
+    "numero": "63",
+    "departement": "Puy-de-Dôme",
+    "prefecture": "Clermont-Ferrand",
+    "region": "Auvergne / Auvergne-Rhône-Alpes"
+  },
+  {
+    "numero": "64",
+    "departement": "Pyrénées-Atlantiques",
+    "prefecture": "Pau",
+    "region": "Aquitaine / Aquitaine-Limousin-Poitou-Charentes"
+  },
+  {
+    "numero": "65",
+    "departement": "Hautes-Pyrénées",
+    "prefecture": "Tarbes",
+    "region": "Midi-Pyrénées / Occitanie"
+  },
+  {
+    "numero": "66",
+    "departement": "Pyrénées-Orientales",
+    "prefecture": "Perpignan",
+    "region": "Languedoc-Roussillon / Occitanie"
+  },
+  {
+    "numero": "67",
+    "departement": "Bas-Rhin",
+    "prefecture": "Strasbourg",
+    "region": "Alsace / Grand-Est"
+  },
+  {
+    "numero": "68",
+    "departement": "Haut-Rhin",
+    "prefecture": "Colmar",
+    "region": "Alsace / Grand-Est"
+  },
+  {
+    "numero": "69",
+    "departement": "Rhône",
+    "prefecture": "Lyon",
+    "region": "Rhône-Alpes / Auvergne-Rhône-Alpes"
+  },
+  {
+    "numero": "70",
+    "departement": "Haute-Saône",
+    "prefecture": "Vesoul",
+    "region": "Franche-Comté / Bourgogne-Franche-Comté-Dijon"
+  },
+  {
+    "numero": "71",
+    "departement": "Saône-et-Loire",
+    "prefecture": "Mâcon",
+    "region": "Bourgogne / Bourgogne-Franche-Comté-Dijon"
+  },
+  {
+    "numero": "72",
+    "departement": "Sarthe",
+    "prefecture": "Le Mans",
+    "region": "Pays de la Loire"
+  },
+  {
+    "numero": "73",
+    "departement": "Savoie",
+    "prefecture": "Chambéry",
+    "region": "Rhône-Alpes / Auvergne-Rhône-Alpes"
+  },
+  {
+    "numero": "74",
+    "departement": "Haute-Savoie",
+    "prefecture": "Annecy",
+    "region": "Rhône-Alpes / Auvergne-Rhône-Alpes"
+  },
+  {
+    "numero": "75",
+    "departement": "Paris",
+    "prefecture": "Paris",
+    "region": "Île-de-France"
+  },
+  {
+    "numero": "76",
+    "departement": "Seine-Maritime",
+    "prefecture": "Rouen",
+    "region": "Haute-Normandie / Normandie"
+  },
+  {
+    "numero": "77",
+    "departement": "Seine-et-Marne",
+    "prefecture": "Melun",
+    "region": "Île-de-France"
+  },
+  {
+    "numero": "78",
+    "departement": "Yvelines",
+    "prefecture": "Versailles",
+    "region": "Île-de-France"
+  },
+  {
+    "numero": "79",
+    "departement": "Deux-Sèvres",
+    "prefecture": "Niort",
+    "region": "Poitou-Charentes / Aquitaine-Limousin-Poitou-Charentes"
+  },
+  {
+    "numero": "80",
+    "departement": "Somme",
+    "prefecture": "Amiens",
+    "region": "Picardie / Hauts-de-France"
+  },
+  {
+    "numero": "81",
+    "departement": "Tarn",
+    "prefecture": "Albi",
+    "region": "Midi-Pyrénées / Occitanie"
+  },
+  {
+    "numero": "82",
+    "departement": "Tarn-et-Garonne",
+    "prefecture": "Montauban",
+    "region": "Midi-Pyrénées / Occitanie"
+  },
+  {
+    "numero": "83",
+    "departement": "Var",
+    "prefecture": "Toulon",
+    "region": "Provence-Alpes-Côte d'Azur"
+  },
+  {
+    "numero": "84",
+    "departement": "Vaucluse",
+    "prefecture": "Avignon",
+    "region": "Provence-Alpes-Côte d'Azur"
+  },
+  {
+    "numero": "85",
+    "departement": "Vendée",
+    "prefecture": "La Roche-sur-Yon",
+    "region": "Pays de la Loire"
+  },
+  {
+    "numero": "86",
+    "departement": "Vienne",
+    "prefecture": "Poitiers",
+    "region": "Poitou-Charentes / Aquitaine-Limousin-Poitou-Charentes"
+  },
+  {
+    "numero": "87",
+    "departement": "Haute-Vienne",
+    "prefecture": "Limoges",
+    "region": "Limousin / Aquitaine-Limousin-Poitou-Charentes"
+  },
+  {
+    "numero": "88",
+    "departement": "Vosges",
+    "prefecture": "Épinal",
+    "region": "Lorraine / Grand-Est"
+  },
+  {
+    "numero": "89",
+    "departement": "Yonne",
+    "prefecture": "Auxerre",
+    "region": "Bourgogne / Bourgogne-Franche-Comté-Dijon"
+  },
+  {
+    "numero": "90",
+    "departement": "Territoire-de-Belfort",
+    "prefecture": "Belfort",
+    "region": "Franche-Comté / Bourgogne-Franche-Comté-Dijon"
+  },
+  {
+    "numero": "91",
+    "departement": "Essonne",
+    "prefecture": "Évry",
+    "region": "Île-de-France"
+  },
+  {
+    "numero": "92",
+    "departement": "Hauts-de-Seine",
+    "prefecture": "Nanterre",
+    "region": "Île-de-France"
+  },
+  {
+    "numero": "93",
+    "departement": "Seine-Saint-Denis",
+    "prefecture": "Bobigny",
+    "region": "Île-de-France"
+  },
+  {
+    "numero": "94",
+    "departement": "Val-de-Marne",
+    "prefecture": "Créteil",
+    "region": "Île-de-France"
+  },
+  {
+    "numero": "95",
+    "departement": "Val-d'Oise",
+    "prefecture": "Cergy",
+    "region": "Île-de-France"
+  },
+  {
+    "numero": "971",
+    "departement": "Guadeloupe",
+    "prefecture": "Basse-Terre",
+    "region": "Guadeloupe"
+  },
+  {
+    "numero": "972",
+    "departement": "Martinique",
+    "prefecture": "Fort-de-France",
+    "region": "Martinique"
+  },
+  {
+    "numero": "973",
+    "departement": "Guyane",
+    "prefecture": "Cayenne",
+    "region": "Guyane"
+  },
+  {
+    "numero": "974",
+    "departement": "La Réunion",
+    "prefecture": "Saint-Denis",
+    "region": "La Réunion"
+  },
+  {
+    "numero": "976",
+    "departement": "Mayotte",
+    "prefecture": "Mamoudzou",
+    "region": "Mayotte"
+  }
+]

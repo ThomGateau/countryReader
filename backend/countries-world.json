@@ -1,0 +1,1385 @@
+[
+  {
+    "code": "ZA",
+    "name": "Afrique du Sud",
+    "emoji": "🇿🇦",
+    "capital": "Pretoria",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "DZ",
+    "name": "Algérie",
+    "emoji": "🇩🇿",
+    "capital": "Alger",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "AO",
+    "name": "Angola",
+    "emoji": "🇦🇴",
+    "capital": "Luanda",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "BJ",
+    "name": "Bénin",
+    "emoji": "🇧🇯",
+    "capital": "Porto-Novo",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "BW",
+    "name": "Botswana",
+    "emoji": "🇧🇼",
+    "capital": "Gaborone",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "BF",
+    "name": "Burkina Faso",
+    "emoji": "🇧🇫",
+    "capital": "Ouagadougou",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "BI",
+    "name": "Burundi",
+    "emoji": "🇧🇮",
+    "capital": "Gitega",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "CM",
+    "name": "Cameroun",
+    "emoji": "🇨🇲",
+    "capital": "Yaoundé",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "CV",
+    "name": "Cap-Vert",
+    "emoji": "🇨🇻",
+    "capital": "Praia",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "CF",
+    "name": "République centrafricaine",
+    "emoji": "🇨🇫",
+    "capital": "Bangui",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "KM",
+    "name": "Comores",
+    "emoji": "🇰🇲",
+    "capital": "Moroni",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "CG",
+    "name": "République du Congo",
+    "emoji": "🇨🇬",
+    "capital": "Brazzaville",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "CD",
+    "name": "République démocratique du Congo",
+    "emoji": "🇨🇩",
+    "capital": "Kinshasa",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "CI",
+    "name": "Côte d'Ivoire",
+    "emoji": "🇨🇮",
+    "capital": "Yamoussoukro",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "DJ",
+    "name": "Djibouti",
+    "emoji": "🇩🇯",
+    "capital": "Djibouti",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "EG",
+    "name": "Égypte",
+    "emoji": "🇪🇬",
+    "capital": "Le Caire",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "ER",
+    "name": "Érythrée",
+    "emoji": "🇪🇷",
+    "capital": "Asmara",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "SZ",
+    "name": "Eswatini",
+    "emoji": "🇸🇿",
+    "capital": "Mbabane",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "ET",
+    "name": "Éthiopie",
+    "emoji": "🇪🇹",
+    "capital": "Addis-Abeba",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "GA",
+    "name": "Gabon",
+    "emoji": "🇬🇦",
+    "capital": "Libreville",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "GM",
+    "name": "Gambie",
+    "emoji": "🇬🇲",
+    "capital": "Banjul",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "GH",
+    "name": "Ghana",
+    "emoji": "🇬🇭",
+    "capital": "Accra",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "GN",
+    "name": "Guinée",
+    "emoji": "🇬🇳",
+    "capital": "Conakry",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "GW",
+    "name": "Guinée-Bissau",
+    "emoji": "🇬🇼",
+    "capital": "Bissau",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "GQ",
+    "name": "Guinée équatoriale",
+    "emoji": "🇬🇶",
+    "capital": "Malabo",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "KE",
+    "name": "Kenya",
+    "emoji": "🇰🇪",
+    "capital": "Nairobi",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "LS",
+    "name": "Lesotho",
+    "emoji": "🇱🇸",
+    "capital": "Maseru",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "LR",
+    "name": "Libéria",
+    "emoji": "🇱🇷",
+    "capital": "Monrovia",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "LY",
+    "name": "Libye",
+    "emoji": "🇱🇾",
+    "capital": "Tripoli",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "MG",
+    "name": "Madagascar",
+    "emoji": "🇲🇬",
+    "capital": "Antananarivo",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "MW",
+    "name": "Malawi",
+    "emoji": "🇲🇼",
+    "capital": "Lilongwe",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "ML",
+    "name": "Mali",
+    "emoji": "🇲🇱",
+    "capital": "Bamako",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "MA",
+    "name": "Maroc",
+    "emoji": "🇲🇦",
+    "capital": "Rabat",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "MU",
+    "name": "Maurice",
+    "emoji": "🇲🇺",
+    "capital": "Port-Louis",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "MR",
+    "name": "Mauritanie",
+    "emoji": "🇲🇷",
+    "capital": "Nouakchott",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "MZ",
+    "name": "Mozambique",
+    "emoji": "🇲🇿",
+    "capital": "Maputo",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "NA",
+    "name": "Namibie",
+    "emoji": "🇳🇦",
+    "capital": "Windhoek",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "NE",
+    "name": "Niger",
+    "emoji": "🇳🇪",
+    "capital": "Niamey",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "NG",
+    "name": "Nigéria",
+    "emoji": "🇳🇬",
+    "capital": "Abuja",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "UG",
+    "name": "Ouganda",
+    "emoji": "🇺🇬",
+    "capital": "Kampala",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "RW",
+    "name": "Rwanda",
+    "emoji": "🇷🇼",
+    "capital": "Kigali",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "ST",
+    "name": "Sao Tomé-et-Principe",
+    "emoji": "🇸🇹",
+    "capital": "São Tomé",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "SN",
+    "name": "Sénégal",
+    "emoji": "🇸🇳",
+    "capital": "Dakar",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "SC",
+    "name": "Seychelles",
+    "emoji": "🇸🇨",
+    "capital": "Victoria",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "SL",
+    "name": "Sierra Leone",
+    "emoji": "🇸🇱",
+    "capital": "Freetown",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "SO",
+    "name": "Somalie",
+    "emoji": "🇸🇴",
+    "capital": "Mogadiscio",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "SD",
+    "name": "Soudan",
+    "emoji": "🇸🇩",
+    "capital": "Khartoum",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "SS",
+    "name": "Soudan du Sud",
+    "emoji": "🇸🇸",
+    "capital": "Djouba",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "TZ",
+    "name": "Tanzanie",
+    "emoji": "🇹🇿",
+    "capital": "Dodoma",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "TD",
+    "name": "Tchad",
+    "emoji": "🇹🇩",
+    "capital": "N'Djamena",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "TG",
+    "name": "Togo",
+    "emoji": "🇹🇬",
+    "capital": "Lomé",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "TN",
+    "name": "Tunisie",
+    "emoji": "🇹🇳",
+    "capital": "Tunis",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "ZM",
+    "name": "Zambie",
+    "emoji": "🇿🇲",
+    "capital": "Lusaka",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "ZW",
+    "name": "Zimbabwe",
+    "emoji": "🇿🇼",
+    "capital": "Harare",
+    "continentName": "Afrique"
+  },
+  {
+    "code": "AG",
+    "name": "Antigua-et-Barbuda",
+    "emoji": "🇦🇬",
+    "capital": "Saint John's",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "AR",
+    "name": "Argentine",
+    "emoji": "🇦🇷",
+    "capital": "Buenos Aires",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "BS",
+    "name": "Bahamas",
+    "emoji": "🇧🇸",
+    "capital": "Nassau",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "BB",
+    "name": "Barbade",
+    "emoji": "🇧🇧",
+    "capital": "Bridgetown",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "BZ",
+    "name": "Belize",
+    "emoji": "🇧🇿",
+    "capital": "Belmopan",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "BO",
+    "name": "Bolivie",
+    "emoji": "🇧🇴",
+    "capital": "Sucre",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "BR",
+    "name": "Brésil",
+    "emoji": "🇧🇷",
+    "capital": "Brasilia",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "CA",
+    "name": "Canada",
+    "emoji": "🇨🇦",
+    "capital": "Ottawa",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "CL",
+    "name": "Chili",
+    "emoji": "🇨🇱",
+    "capital": "Santiago",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "CO",
+    "name": "Colombie",
+    "emoji": "🇨🇴",
+    "capital": "Bogota",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "CR",
+    "name": "Costa Rica",
+    "emoji": "🇨🇷",
+    "capital": "San José",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "CU",
+    "name": "Cuba",
+    "emoji": "🇨🇺",
+    "capital": "La Havane",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "DM",
+    "name": "Dominique",
+    "emoji": "🇩🇲",
+    "capital": "Roseau",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "EC",
+    "name": "Équateur",
+    "emoji": "🇪🇨",
+    "capital": "Quito",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "US",
+    "name": "États-Unis",
+    "emoji": "🇺🇸",
+    "capital": "Washington",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "GD",
+    "name": "Grenade",
+    "emoji": "🇬🇩",
+    "capital": "Saint-Georges",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "GT",
+    "name": "Guatemala",
+    "emoji": "🇬🇹",
+    "capital": "Guatemala",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "GY",
+    "name": "Guyana",
+    "emoji": "🇬🇾",
+    "capital": "Georgetown",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "HT",
+    "name": "Haïti",
+    "emoji": "🇭🇹",
+    "capital": "Port-au-Prince",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "HN",
+    "name": "Honduras",
+    "emoji": "🇭🇳",
+    "capital": "Tegucigalpa",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "JM",
+    "name": "Jamaïque",
+    "emoji": "🇯🇲",
+    "capital": "Kingston",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "MX",
+    "name": "Mexique",
+    "emoji": "🇲🇽",
+    "capital": "Mexico",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "NI",
+    "name": "Nicaragua",
+    "emoji": "🇳🇮",
+    "capital": "Managua",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "PA",
+    "name": "Panama",
+    "emoji": "🇵🇦",
+    "capital": "Panama",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "PY",
+    "name": "Paraguay",
+    "emoji": "🇵🇾",
+    "capital": "Asuncion",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "PE",
+    "name": "Pérou",
+    "emoji": "🇵🇪",
+    "capital": "Lima",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "DO",
+    "name": "République dominicaine",
+    "emoji": "🇩🇴",
+    "capital": "Saint-Domingue",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "KN",
+    "name": "Saint-Christophe-et-Niévès",
+    "emoji": "🇰🇳",
+    "capital": "Basseterre",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "LC",
+    "name": "Sainte-Lucie",
+    "emoji": "🇱🇨",
+    "capital": "Castries",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "VC",
+    "name": "Saint-Vincent-et-les-Grenadines",
+    "emoji": "🇻🇨",
+    "capital": "Kingstown",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "SV",
+    "name": "Salvador",
+    "emoji": "🇸🇻",
+    "capital": "San Salvador",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "SR",
+    "name": "Suriname",
+    "emoji": "🇸🇷",
+    "capital": "Paramaribo",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "TT",
+    "name": "Trinité-et-Tobago",
+    "emoji": "🇹🇹",
+    "capital": "Port-d'Espagne",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "UY",
+    "name": "Uruguay",
+    "emoji": "🇺🇾",
+    "capital": "Montevideo",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "VE",
+    "name": "Venezuela",
+    "emoji": "🇻🇪",
+    "capital": "Caracas",
+    "continentName": "Amérique"
+  },
+  {
+    "code": "AF",
+    "name": "Afghanistan",
+    "emoji": "🇦🇫",
+    "capital": "Kaboul",
+    "continentName": "Asie"
+  },
+  {
+    "code": "SA",
+    "name": "Arabie saoudite",
+    "emoji": "🇸🇦",
+    "capital": "Riyad",
+    "continentName": "Asie"
+  },
+  {
+    "code": "AM",
+    "name": "Arménie",
+    "emoji": "🇦🇲",
+    "capital": "Erevan",
+    "continentName": "Asie"
+  },
+  {
+    "code": "AZ",
+    "name": "Azerbaïdjan",
+    "emoji": "🇦🇿",
+    "capital": "Bakou",
+    "continentName": "Asie"
+  },
+  {
+    "code": "BH",
+    "name": "Bahreïn",
+    "emoji": "🇧🇭",
+    "capital": "Manama",
+    "continentName": "Asie"
+  },
+  {
+    "code": "BD",
+    "name": "Bangladesh",
+    "emoji": "🇧🇩",
+    "capital": "Dacca",
+    "continentName": "Asie"
+  },
+  {
+    "code": "BT",
+    "name": "Bhoutan",
+    "emoji": "🇧🇹",
+    "capital": "Thimphou",
+    "continentName": "Asie"
+  },
+  {
+    "code": "MM",
+    "name": "Birmanie",
+    "emoji": "🇲🇲",
+    "capital": "Naypyidaw",
+    "continentName": "Asie"
+  },
+  {
+    "code": "BN",
+    "name": "Brunei",
+    "emoji": "🇧🇳",
+    "capital": "Bandar Seri Begawan",
+    "continentName": "Asie"
+  },
+  {
+    "code": "KH",
+    "name": "Cambodge",
+    "emoji": "🇰🇭",
+    "capital": "Phnom Penh",
+    "continentName": "Asie"
+  },
+  {
+    "code": "CN",
+    "name": "Chine",
+    "emoji": "🇨🇳",
+    "capital": "Pékin",
+    "continentName": "Asie"
+  },
+  {
+    "code": "KP",
+    "name": "Corée du Nord",
+    "emoji": "🇰🇵",
+    "capital": "Pyongyang",
+    "continentName": "Asie"
+  },
+  {
+    "code": "KR",
+    "name": "Corée du Sud",
+    "emoji": "🇰🇷",
+    "capital": "Séoul",
+    "continentName": "Asie"
+  },
+  {
+    "code": "AE",
+    "name": "Émirats arabes unis",
+    "emoji": "🇦🇪",
+    "capital": "Abou Dabi",
+    "continentName": "Asie"
+  },
+  {
+    "code": "GE",
+    "name": "Géorgie",
+    "emoji": "🇬🇪",
+    "capital": "Tbilissi",
+    "continentName": "Asie"
+  },
+  {
+    "code": "IN",
+    "name": "Inde",
+    "emoji": "🇮🇳",
+    "capital": "New Delhi",
+    "continentName": "Asie"
+  },
+  {
+    "code": "ID",
+    "name": "Indonésie",
+    "emoji": "🇮🇩",
+    "capital": "Jakarta",
+    "continentName": "Asie"
+  },
+  {
+    "code": "IQ",
+    "name": "Irak",
+    "emoji": "🇮🇶",
+    "capital": "Bagdad",
+    "continentName": "Asie"
+  },
+  {
+    "code": "IR",
+    "name": "Iran",
+    "emoji": "🇮🇷",
+    "capital": "Téhéran",
+    "continentName": "Asie"
+  },
+  {
+    "code": "IL",
+    "name": "Israël",
+    "emoji": "🇮🇱",
+    "capital": "Jérusalem",
+    "continentName": "Asie"
+  },
+  {
+    "code": "JP",
+    "name": "Japon",
+    "emoji": "🇯🇵",
+    "capital": "Tokyo",
+    "continentName": "Asie"
+  },
+  {
+    "code": "JO",
+    "name": "Jordanie",
+    "emoji": "🇯🇴",
+    "capital": "Amman",
+    "continentName": "Asie"
+  },
+  {
+    "code": "KZ",
+    "name": "Kazakhstan",
+    "emoji": "🇰🇿",
+    "capital": "Astana",
+    "continentName": "Asie"
+  },
+  {
+    "code": "KG",
+    "name": "Kirghizistan",
+    "emoji": "🇰🇬",
+    "capital": "Bichkek",
+    "continentName": "Asie"
+  },
+  {
+    "code": "KW",
+    "name": "Koweït",
+    "emoji": "🇰🇼",
+    "capital": "Koweït",
+    "continentName": "Asie"
+  },
+  {
+    "code": "LA",
+    "name": "Laos",
+    "emoji": "🇱🇦",
+    "capital": "Vientiane",
+    "continentName": "Asie"
+  },
+  {
+    "code": "LB",
+    "name": "Liban",
+    "emoji": "🇱🇧",
+    "capital": "Beyrouth",
+    "continentName": "Asie"
+  },
+  {
+    "code": "MY",
+    "name": "Malaisie",
+    "emoji": "🇲🇾",
+    "capital": "Kuala Lumpur",
+    "continentName": "Asie"
+  },
+  {
+    "code": "MV",
+    "name": "Maldives",
+    "emoji": "🇲🇻",
+    "capital": "Malé",
+    "continentName": "Asie"
+  },
+  {
+    "code": "MN",
+    "name": "Mongolie",
+    "emoji": "🇲🇳",
+    "capital": "Oulan-Bator",
+    "continentName": "Asie"
+  },
+  {
+    "code": "NP",
+    "name": "Népal",
+    "emoji": "🇳🇵",
+    "capital": "Katmandou",
+    "continentName": "Asie"
+  },
+  {
+    "code": "OM",
+    "name": "Oman",
+    "emoji": "🇴🇲",
+    "capital": "Mascate",
+    "continentName": "Asie"
+  },
+  {
+    "code": "UZ",
+    "name": "Ouzbékistan",
+    "emoji": "🇺🇿",
+    "capital": "Tachkent",
+    "continentName": "Asie"
+  },
+  {
+    "code": "PK",
+    "name": "Pakistan",
+    "emoji": "🇵🇰",
+    "capital": "Islamabad",
+    "continentName": "Asie"
+  },
+  {
+    "code": "PS",
+    "name": "Palestine",
+    "emoji": "🇵🇸",
+    "capital": "Ramallah",
+    "continentName": "Asie"
+  },
+  {
+    "code": "PH",
+    "name": "Philippines",
+    "emoji": "🇵🇭",
+    "capital": "Manille",
+    "continentName": "Asie"
+  },
+  {
+    "code": "QA",
+    "name": "Qatar",
+    "emoji": "🇶🇦",
+    "capital": "Doha",
+    "continentName": "Asie"
+  },
+  {
+    "code": "SG",
+    "name": "Singapour",
+    "emoji": "🇸🇬",
+    "capital": "Singapour",
+    "continentName": "Asie"
+  },
+  {
+    "code": "LK",
+    "name": "Sri Lanka",
+    "emoji": "🇱🇰",
+    "capital": "Sri Jayawardenapura Kotte",
+    "continentName": "Asie"
+  },
+  {
+    "code": "SY",
+    "name": "Syrie",
+    "emoji": "🇸🇾",
+    "capital": "Damas",
+    "continentName": "Asie"
+  },
+  {
+    "code": "TJ",
+    "name": "Tadjikistan",
+    "emoji": "🇹🇯",
+    "capital": "Douchanbé",
+    "continentName": "Asie"
+  },
+  {
+    "code": "TH",
+    "name": "Thaïlande",
+    "emoji": "🇹🇭",
+    "capital": "Bangkok",
+    "continentName": "Asie"
+  },
+  {
+    "code": "TL",
+    "name": "Timor oriental",
+    "emoji": "🇹🇱",
+    "capital": "Dili",
+    "continentName": "Asie"
+  },
+  {
+    "code": "TM",
+    "name": "Turkménistan",
+    "emoji": "🇹🇲",
+    "capital": "Achgabat",
+    "continentName": "Asie"
+  },
+  {
+    "code": "TR",
+    "name": "Turquie",
+    "emoji": "🇹🇷",
+    "capital": "Ankara",
+    "continentName": "Asie"
+  },
+  {
+    "code": "VN",
+    "name": "Vietnam",
+    "emoji": "🇻🇳",
+    "capital": "Hanoï",
+    "continentName": "Asie"
+  },
+  {
+    "code": "YE",
+    "name": "Yémen",
+    "emoji": "🇾🇪",
+    "capital": "Sanaa",
+    "continentName": "Asie"
+  },
+  {
+    "code": "AL",
+    "name": "Albanie",
+    "emoji": "🇦🇱",
+    "capital": "Tirana",
+    "continentName": "Europe"
+  },
+  {
+    "code": "DE",
+    "name": "Allemagne",
+    "emoji": "🇩🇪",
+    "capital": "Berlin",
+    "continentName": "Europe"
+  },
+  {
+    "code": "AD",
+    "name": "Andorre",
+    "emoji": "🇦🇩",
+    "capital": "Andorre-la-Vieille",
+    "continentName": "Europe"
+  },
+  {
+    "code": "AT",
+    "name": "Autriche",
+    "emoji": "🇦🇹",
+    "capital": "Vienne",
+    "continentName": "Europe"
+  },
+  {
+    "code": "BE",
+    "name": "Belgique",
+    "emoji": "🇧🇪",
+    "capital": "Bruxelles",
+    "continentName": "Europe"
+  },
+  {
+    "code": "BY",
+    "name": "Biélorussie",
+    "emoji": "🇧🇾",
+    "capital": "Minsk",
+    "continentName": "Europe"
+  },
+  {
+    "code": "BA",
+    "name": "Bosnie-Herzégovine",
+    "emoji": "🇧🇦",
+    "capital": "Sarajevo",
+    "continentName": "Europe"
+  },
+  {
+    "code": "BG",
+    "name": "Bulgarie",
+    "emoji": "🇧🇬",
+    "capital": "Sofia",
+    "continentName": "Europe"
+  },
+  {
+    "code": "CY",
+    "name": "Chypre",
+    "emoji": "🇨🇾",
+    "capital": "Nicosie",
+    "continentName": "Europe"
+  },
+  {
+    "code": "HR",
+    "name": "Croatie",
+    "emoji": "🇭🇷",
+    "capital": "Zagreb",
+    "continentName": "Europe"
+  },
+  {
+    "code": "DK",
+    "name": "Danemark",
+    "emoji": "🇩🇰",
+    "capital": "Copenhague",
+    "continentName": "Europe"
+  },
+  {
+    "code": "ES",
+    "name": "Espagne",
+    "emoji": "🇪🇸",
+    "capital": "Madrid",
+    "continentName": "Europe"
+  },
+  {
+    "code": "EE",
+    "name": "Estonie",
+    "emoji": "🇪🇪",
+    "capital": "Tallinn",
+    "continentName": "Europe"
+  },
+  {
+    "code": "FI",
+    "name": "Finlande",
+    "emoji": "🇫🇮",
+    "capital": "Helsinki",
+    "continentName": "Europe"
+  },
+  {
+    "code": "FR",
+    "name": "France",
+    "emoji": "🇫🇷",
+    "capital": "Paris",
+    "continentName": "Europe"
+  },
+  {
+    "code": "GR",
+    "name": "Grèce",
+    "emoji": "🇬🇷",
+    "capital": "Athènes",
+    "continentName": "Europe"
+  },
+  {
+    "code": "HU",
+    "name": "Hongrie",
+    "emoji": "🇭🇺",
+    "capital": "Budapest",
+    "continentName": "Europe"
+  },
+  {
+    "code": "IE",
+    "name": "Irlande",
+    "emoji": "🇮🇪",
+    "capital": "Dublin",
+    "continentName": "Europe"
+  },
+  {
+    "code": "IS",
+    "name": "Islande",
+    "emoji": "🇮🇸",
+    "capital": "Reykjavik",
+    "continentName": "Europe"
+  },
+  {
+    "code": "IT",
+    "name": "Italie",
+    "emoji": "🇮🇹",
+    "capital": "Rome",
+    "continentName": "Europe"
+  },
+  {
+    "code": "LV",
+    "name": "Lettonie",
+    "emoji": "🇱🇻",
+    "capital": "Riga",
+    "continentName": "Europe"
+  },
+  {
+    "code": "LI",
+    "name": "Liechtenstein",
+    "emoji": "🇱🇮",
+    "capital": "Vaduz",
+    "continentName": "Europe"
+  },
+  {
+    "code": "LT",
+    "name": "Lituanie",
+    "emoji": "🇱🇹",
+    "capital": "Vilnius",
+    "continentName": "Europe"
+  },
+  {
+    "code": "LU",
+    "name": "Luxembourg",
+    "emoji": "🇱🇺",
+    "capital": "Luxembourg",
+    "continentName": "Europe"
+  },
+  {
+    "code": "MK",
+    "name": "Macédoine du Nord",
+    "emoji": "🇲🇰",
+    "capital": "Skopje",
+    "continentName": "Europe"
+  },
+  {
+    "code": "MT",
+    "name": "Malte",
+    "emoji": "🇲🇹",
+    "capital": "La Valette",
+    "continentName": "Europe"
+  },
+  {
+    "code": "MD",
+    "name": "Moldavie",
+    "emoji": "🇲🇩",
+    "capital": "Chisinau",
+    "continentName": "Europe"
+  },
+  {
+    "code": "MC",
+    "name": "Monaco",
+    "emoji": "🇲🇨",
+    "capital": "Monaco",
+    "continentName": "Europe"
+  },
+  {
+    "code": "ME",
+    "name": "Monténégro",
+    "emoji": "🇲🇪",
+    "capital": "Podgorica",
+    "continentName": "Europe"
+  },
+  {
+    "code": "NO",
+    "name": "Norvège",
+    "emoji": "🇳🇴",
+    "capital": "Oslo",
+    "continentName": "Europe"
+  },
+  {
+    "code": "NL",
+    "name": "Pays-Bas",
+    "emoji": "🇳🇱",
+    "capital": "Amsterdam",
+    "continentName": "Europe"
+  },
+  {
+    "code": "PL",
+    "name": "Pologne",
+    "emoji": "🇵🇱",
+    "capital": "Varsovie",
+    "continentName": "Europe"
+  },
+  {
+    "code": "PT",
+    "name": "Portugal",
+    "emoji": "🇵🇹",
+    "capital": "Lisbonne",
+    "continentName": "Europe"
+  },
+  {
+    "code": "RO",
+    "name": "Roumanie",
+    "emoji": "🇷🇴",
+    "capital": "Bucarest",
+    "continentName": "Europe"
+  },
+  {
+    "code": "GB",
+    "name": "Royaume-Uni",
+    "emoji": "🇬🇧",
+    "capital": "Londres",
+    "continentName": "Europe"
+  },
+  {
+    "code": "RU",
+    "name": "Russie",
+    "emoji": "🇷🇺",
+    "capital": "Moscou",
+    "continentName": "Europe"
+  },
+  {
+    "code": "SM",
+    "name": "Saint-Marin",
+    "emoji": "🇸🇲",
+    "capital": "Saint-Marin",
+    "continentName": "Europe"
+  },
+  {
+    "code": "RS",
+    "name": "Serbie",
+    "emoji": "🇷🇸",
+    "capital": "Belgrade",
+    "continentName": "Europe"
+  },
+  {
+    "code": "SK",
+    "name": "Slovaquie",
+    "emoji": "🇸🇰",
+    "capital": "Bratislava",
+    "continentName": "Europe"
+  },
+  {
+    "code": "SI",
+    "name": "Slovénie",
+    "emoji": "🇸🇮",
+    "capital": "Ljubljana",
+    "continentName": "Europe"
+  },
+  {
+    "code": "SE",
+    "name": "Suède",
+    "emoji": "🇸🇪",
+    "capital": "Stockholm",
+    "continentName": "Europe"
+  },
+  {
+    "code": "CH",
+    "name": "Suisse",
+    "emoji": "🇨🇭",
+    "capital": "Berne",
+    "continentName": "Europe"
+  },
+  {
+    "code": "CZ",
+    "name": "Tchéquie",
+    "emoji": "🇨🇿",
+    "capital": "Prague",
+    "continentName": "Europe"
+  },
+  {
+    "code": "UA",
+    "name": "Ukraine",
+    "emoji": "🇺🇦",
+    "capital": "Kiev",
+    "continentName": "Europe"
+  },
+  {
+    "code": "VA",
+    "name": "Vatican",
+    "emoji": "🇻🇦",
+    "capital": "Cité du Vatican",
+    "continentName": "Europe"
+  },
+  {
+    "code": "AU",
+    "name": "Australie",
+    "emoji": "🇦🇺",
+    "capital": "Canberra",
+    "continentName": "Océanie"
+  },
+  {
+    "code": "FJ",
+    "name": "Fidji",
+    "emoji": "🇫🇯",
+    "capital": "Suva",
+    "continentName": "Océanie"
+  },
+  {
+    "code": "KI",
+    "name": "Kiribati",
+    "emoji": "🇰🇮",
+    "capital": "Tarawa-Sud",
+    "continentName": "Océanie"
+  },
+  {
+    "code": "MH",
+    "name": "Îles Marshall",
+    "emoji": "🇲🇭",
+    "capital": "Majuro",
+    "continentName": "Océanie"
+  },
+  {
+    "code": "FM",
+    "name": "Micronésie",
+    "emoji": "🇫🇲",
+    "capital": "Palikir",
+    "continentName": "Océanie"
+  },
+  {
+    "code": "NR",
+    "name": "Nauru",
+    "emoji": "🇳🇷",
+    "capital": "Yaren",
+    "continentName": "Océanie"
+  },
+  {
+    "code": "NZ",
+    "name": "Nouvelle-Zélande",
+    "emoji": "🇳🇿",
+    "capital": "Wellington",
+    "continentName": "Océanie"
+  },
+  {
+    "code": "PW",
+    "name": "Palaos",
+    "emoji": "🇵🇼",
+    "capital": "Ngerulmud",
+    "continentName": "Océanie"
+  },
+  {
+    "code": "PG",
+    "name": "Papouasie-Nouvelle-Guinée",
+    "emoji": "🇵🇬",
+    "capital": "Port Moresby",
+    "continentName": "Océanie"
+  },
+  {
+    "code": "SB",
+    "name": "Îles Salomon",
+    "emoji": "🇸🇧",
+    "capital": "Honiara",
+    "continentName": "Océanie"
+  },
+  {
+    "code": "WS",
+    "name": "Samoa",
+    "emoji": "🇼🇸",
+    "capital": "Apia",
+    "continentName": "Océanie"
+  },
+  {
+    "code": "TO",
+    "name": "Tonga",
+    "emoji": "🇹🇴",
+    "capital": "Nuku'alofa",
+    "continentName": "Océanie"
+  },
+  {
+    "code": "TV",
+    "name": "Tuvalu",
+    "emoji": "🇹🇻",
+    "capital": "Funafuti",
+    "continentName": "Océanie"
+  },
+  {
+    "code": "VU",
+    "name": "Vanuatu",
+    "emoji": "🇻🇺",
+    "capital": "Port-Vila",
+    "continentName": "Océanie"
+  },
+  {
+    "code": "CK",
+    "name": "Îles Cook",
+    "emoji": "🇨🇰",
+    "capital": "Avarua",
+    "continentName": "Océanie",
+    "specialStatus": "État libre associé",
+    "specialNote": "Les Îles Cook forment un État autonome en libre association avec la Nouvelle-Zélande depuis 1965. Elles gèrent librement leurs affaires intérieures et leur politique étrangère, disposent d'un gouvernement souverain et sont reconnues par l'ONU comme État non membre ayant la capacité de conclure des traités, tandis que leurs habitants détiennent la citoyenneté néo-zélandaise."
+  },
+  {
+    "code": "NU",
+    "name": "Niue",
+    "emoji": "🇳🇺",
+    "capital": "Alofi",
+    "continentName": "Océanie",
+    "specialStatus": "État libre associé",
+    "specialNote": "Niue est un État autonome en libre association avec la Nouvelle-Zélande depuis 1974. Dotée de sa propre Constitution et d'un gouvernement indépendant pour ses affaires internes et internationales, Niue partage une citoyenneté commune avec la Nouvelle-Zélande qui assure sa défense sur demande."
+  }
+]
