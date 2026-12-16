@@ -2,9 +2,7 @@ import { Field, InputType } from "type-graphql";
 import { Departement } from "../entities/Departement";
 
 @InputType()
-export class DepartementFilterInput
-  implements Partial<Pick<Departement, "numero" | "region">>
-{
+export class DepartementFilterInput implements Partial<Departement> {
   @Field({ nullable: true })
   numero?: string;
 

@@ -22,7 +22,7 @@ export type DepartementViewModel = Departement & {
 
 export class GeoPresenter {
   static toCountryCard(
-    country: CountrySummary & Partial<Pick<Country, "continent">>,
+    country: CountrySummary & Partial<Country>,
     fallbackContinent?: string
   ): CountryCardViewModel {
     const continentName =

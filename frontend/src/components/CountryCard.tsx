@@ -3,7 +3,7 @@ import type { Country, CountrySummary } from "../types/geo";
 import { GeoPresenter } from "../presenters/geoPresenter";
 
 interface CountryCardProps {
-  country: CountrySummary & Partial<Pick<Country, "continent">>;
+  country: CountrySummary & Partial<Country>;
   fallbackContinent?: string;
 }
 

@@ -33,6 +33,4 @@ export interface Departement {
   region: string;
 }
 
-export type DepartementFilter = Partial<
-  Pick<Departement, "numero" | "region">
->;
+export type DepartementFilter = Partial<Departement>;
