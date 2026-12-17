@@ -1,7 +1,6 @@
 import { CreateCountryDto, UpdateCountryDto } from "../dto";
 import { Country } from "../entities/Country";
 
-/** Intention validée : données prêtes à créer un pays. */
 export interface CountryInput {
   name: string;
   code: string;
@@ -12,7 +11,6 @@ export interface CountryInput {
   continentName: string;
 }
 
-/** Intention validée : données prêtes à modifier un pays. */
 export interface CountryUpdateInput {
   name?: string;
   code?: string;
@@ -23,12 +21,6 @@ export interface CountryUpdateInput {
   continentName?: string;
 }
 
-/**
- * Construit l'intention de création à partir du DTO déjà validé.
- *
- * @param dto - DTO validé par `validateInput`.
- * @returns Les données normalisées pour le domaine.
- */
 export function toCountryInput(dto: CreateCountryDto): CountryInput {
   return {
     name: dto.name,
@@ -41,13 +33,9 @@ export function toCountryInput(dto: CreateCountryDto): CountryInput {
   };
 }
 
-/**
- * Construit l'intention de modification à partir du DTO déjà validé.
- *
- * @param dto - DTO validé par `validateInput`.
- * @returns Les données normalisées pour le domaine.
- */
-export function toCountryUpdateInput(dto: UpdateCountryDto): CountryUpdateInput {
+export function toCountryUpdateInput(
+  dto: UpdateCountryDto,
+): CountryUpdateInput {
   return {
     ...dto,
     code: dto.code !== undefined ? Country.normalizeCode(dto.code) : undefined,

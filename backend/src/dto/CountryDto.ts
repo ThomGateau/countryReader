@@ -5,11 +5,8 @@ import { Field, InputType } from "type-graphql";
 const CODE = /^[A-Za-z]{2,3}$/;
 
 const trim = () =>
-  Transform(({ value }) =>
-    typeof value === "string" ? value.trim() : value
-  );
+  Transform(({ value }) => (typeof value === "string" ? value.trim() : value));
 
-/** Données brutes reçues du client pour créer un pays. */
 @InputType()
 export class CreateCountryDto {
   @trim()
@@ -55,7 +52,6 @@ export class CreateCountryDto {
   continentName: string;
 }
 
-/** Données brutes reçues du client pour modifier un pays. */
 @InputType()
 export class UpdateCountryDto implements Partial<CreateCountryDto> {
   @IsOptional()

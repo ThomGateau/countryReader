@@ -3,11 +3,8 @@ import { IsOptional, IsString, MinLength } from "class-validator";
 import { Field, InputType } from "type-graphql";
 
 const trim = () =>
-  Transform(({ value }) =>
-    typeof value === "string" ? value.trim() : value
-  );
+  Transform(({ value }) => (typeof value === "string" ? value.trim() : value));
 
-/** Données brutes reçues du client pour créer un continent. */
 @InputType()
 export class CreateContinentDto {
   @trim()
@@ -17,7 +14,6 @@ export class CreateContinentDto {
   name: string;
 }
 
-/** Données brutes reçues du client pour modifier un continent. */
 @InputType()
 export class UpdateContinentDto implements Partial<CreateContinentDto> {
   @IsOptional()

@@ -19,12 +19,6 @@ export class DepartementPresenter {
   @Field()
   region: string;
 
-  /**
-   * Transforme une entité en réponse API.
-   *
-   * @param departement - Département issu du domaine.
-   * @returns L'instance de présentation (via `plainToInstance`).
-   */
   static fromEntity(departement: Departement): DepartementPresenter {
     return plainToInstance(DepartementPresenter, {
       id: departement.id,
