@@ -11,7 +11,7 @@ const trim = () =>
 export class CreateCountryDto {
   @trim()
   @IsString()
-  @MinLength(1)
+  @MinLength(2)
   @Field()
   name: string;
 
@@ -23,13 +23,13 @@ export class CreateCountryDto {
 
   @trim()
   @IsString()
-  @MinLength(1)
+  @MinLength(2)
   @Field()
   emoji: string;
 
   @trim()
   @IsString()
-  @MinLength(1)
+  @MinLength(2)
   @Field()
   capital: string;
 
@@ -47,7 +47,7 @@ export class CreateCountryDto {
 
   @trim()
   @IsString()
-  @MinLength(1)
+  @MinLength(2)
   @Field()
   continentName: string;
 }
@@ -57,7 +57,7 @@ export class UpdateCountryDto implements Partial<CreateCountryDto> {
   @IsOptional()
   @trim()
   @IsString()
-  @MinLength(1)
+  @MinLength(2)
   @Field({ nullable: true })
   name?: string;
 
@@ -71,14 +71,14 @@ export class UpdateCountryDto implements Partial<CreateCountryDto> {
   @IsOptional()
   @trim()
   @IsString()
-  @MinLength(1)
+  @MinLength(2)
   @Field({ nullable: true })
   emoji?: string;
 
   @IsOptional()
   @trim()
   @IsString()
-  @MinLength(1)
+  @MinLength(2)
   @Field({ nullable: true })
   capital?: string;
 
@@ -97,7 +97,7 @@ export class UpdateCountryDto implements Partial<CreateCountryDto> {
   @IsOptional()
   @trim()
   @IsString()
-  @MinLength(1)
+  @MinLength(2)
   @Field({ nullable: true })
   continentName?: string;
 }

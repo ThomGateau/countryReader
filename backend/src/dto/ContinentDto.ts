@@ -9,7 +9,7 @@ const trim = () =>
 export class CreateContinentDto {
   @trim()
   @IsString()
-  @MinLength(1)
+  @MinLength(2)
   @Field()
   name: string;
 }
@@ -19,7 +19,7 @@ export class UpdateContinentDto implements Partial<CreateContinentDto> {
   @IsOptional()
   @trim()
   @IsString()
-  @MinLength(1)
+  @MinLength(2)
   @Field({ nullable: true })
   name?: string;
 }
