@@ -1,3 +1,4 @@
+import { plainToInstance, Type } from "class-transformer";
 import { Field, Int, ObjectType } from "type-graphql";
 import { Country } from "../entities/Country";
 
@@ -29,17 +30,6 @@ export class CountrySummaryPresenter {
 
   @Field(() => String, { nullable: true })
   specialStatus?: string | null;
-
-  static fromEntity(country: Country): CountrySummaryPresenter {
-    return {
-      id: country.id,
-      name: country.name,
-      code: country.code,
-      emoji: country.emoji,
-      capital: country.capital,
-      specialStatus: country.specialStatus ?? null,
-    };
-  }
 }
 
 @ObjectType("Country")
@@ -66,10 +56,17 @@ export class CountryPresenter {
   specialNote?: string | null;
 
   @Field(() => ContinentSummaryPresenter)
+  @Type(() => ContinentSummaryPresenter)
   continent: ContinentSummaryPresenter;
 
+  /**
+   * Transforme une entité en réponse API.
+   *
+   * @param country - Pays issu du domaine.
+   * @returns L'instance de présentation (via `plainToInstance`).
+   */
   static fromEntity(country: Country): CountryPresenter {
-    return {
+    return plainToInstance(CountryPresenter, {
       id: country.id,
       name: country.name,
       code: country.code,
@@ -81,7 +78,7 @@ export class CountryPresenter {
         id: country.continent.id,
         name: country.continent.name,
       },
-    };
+    });
   }
 
   static fromEntityList(countries: Country[]): CountryPresenter[] {

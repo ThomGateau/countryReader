@@ -1,18 +1,7 @@
 import { CreateCountryDto, UpdateCountryDto } from "../dto";
 import { Country } from "../entities/Country";
 
-function requiredText(value: string | undefined | null, message: string): string {
-  const text = value?.trim() ?? "";
-  if (!text) {
-    throw new Error(message);
-  }
-  return text;
-}
-
-function optionalText(value: string | undefined | null): string | null {
-  return value?.trim() || null;
-}
-
+/** Intention validée : données prêtes à créer un pays. */
 export interface CountryInput {
   name: string;
   code: string;
@@ -23,6 +12,7 @@ export interface CountryInput {
   continentName: string;
 }
 
+/** Intention validée : données prêtes à modifier un pays. */
 export interface CountryUpdateInput {
   name?: string;
   code?: string;
@@ -33,46 +23,37 @@ export interface CountryUpdateInput {
   continentName?: string;
 }
 
+/**
+ * Construit l'intention de création à partir du DTO déjà validé.
+ *
+ * @param dto - DTO validé par `validateInput`.
+ * @returns Les données normalisées pour le domaine.
+ */
 export function toCountryInput(dto: CreateCountryDto): CountryInput {
   return {
-    name: requiredText(dto.name, "Le nom du pays est obligatoire."),
+    name: dto.name,
     code: Country.normalizeCode(dto.code),
-    emoji: requiredText(dto.emoji, "L'emoji du drapeau est obligatoire."),
-    capital: requiredText(dto.capital, "La capitale est obligatoire."),
-    specialStatus: optionalText(dto.specialStatus),
-    specialNote: optionalText(dto.specialNote),
-    continentName: requiredText(
-      dto.continentName,
-      "Le continent est obligatoire."
-    ),
+    emoji: dto.emoji,
+    capital: dto.capital,
+    specialStatus: dto.specialStatus || null,
+    specialNote: dto.specialNote || null,
+    continentName: dto.continentName,
   };
 }
 
+/**
+ * Construit l'intention de modification à partir du DTO déjà validé.
+ *
+ * @param dto - DTO validé par `validateInput`.
+ * @returns Les données normalisées pour le domaine.
+ */
 export function toCountryUpdateInput(dto: UpdateCountryDto): CountryUpdateInput {
   return {
-    name:
-      dto.name !== undefined
-        ? requiredText(dto.name, "Le nom du pays ne peut pas être vide.")
-        : undefined,
-    code:
-      dto.code !== undefined ? Country.normalizeCode(dto.code) : undefined,
-    emoji:
-      dto.emoji !== undefined
-        ? requiredText(dto.emoji, "L'emoji du drapeau ne peut pas être vide.")
-        : undefined,
-    capital:
-      dto.capital !== undefined
-        ? requiredText(dto.capital, "La capitale ne peut pas être vide.")
-        : undefined,
+    ...dto,
+    code: dto.code !== undefined ? Country.normalizeCode(dto.code) : undefined,
     specialStatus:
-      dto.specialStatus !== undefined
-        ? optionalText(dto.specialStatus)
-        : undefined,
+      dto.specialStatus !== undefined ? dto.specialStatus || null : undefined,
     specialNote:
-      dto.specialNote !== undefined ? optionalText(dto.specialNote) : undefined,
-    continentName:
-      dto.continentName !== undefined
-        ? requiredText(dto.continentName, "Le continent est obligatoire.")
-        : undefined,
+      dto.specialNote !== undefined ? dto.specialNote || null : undefined,
   };
 }

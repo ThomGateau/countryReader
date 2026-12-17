@@ -4,6 +4,7 @@ import { Continent } from "../entities/Continent";
 import { CreateCountryDto, UpdateCountryDto } from "../dto";
 import { toCountryInput, toCountryUpdateInput } from "../inputs/CountryInput";
 import { CountryPresenter } from "../presenters";
+import { validateInput } from "../utils/validateInput";
 
 @Resolver(() => CountryPresenter)
 export class CountryResolver {
@@ -35,7 +36,8 @@ export class CountryResolver {
   }
 
   @Mutation(() => CountryPresenter)
-  async createCountry(@Arg("data") dto: CreateCountryDto): Promise<CountryPresenter> {
+  async createCountry(@Arg("data") plain: CreateCountryDto): Promise<CountryPresenter> {
+    const dto = await validateInput(CreateCountryDto, plain);
     const input = toCountryInput(dto);
 
     const existing = await Country.findOneBy({ code: input.code });
@@ -58,9 +60,11 @@ export class CountryResolver {
   @Mutation(() => CountryPresenter)
   async updateCountry(
     @Arg("id", () => Int) id: number,
-    @Arg("data") dto: UpdateCountryDto
+    @Arg("data") plain: UpdateCountryDto
   ): Promise<CountryPresenter> {
+    const dto = await validateInput(UpdateCountryDto, plain);
     const input = toCountryUpdateInput(dto);
+
     const country = await Country.findOneBy({ id });
     if (!country) {
       throw new Error(`Pays #${id} introuvable.`);

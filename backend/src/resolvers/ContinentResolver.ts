@@ -3,6 +3,7 @@ import { Continent } from "../entities/Continent";
 import { CreateContinentDto, UpdateContinentDto } from "../dto";
 import { toContinentInput, toContinentUpdateInput } from "../inputs/ContinentInput";
 import { ContinentPresenter } from "../presenters";
+import { validateInput } from "../utils/validateInput";
 
 @Resolver(() => ContinentPresenter)
 export class ContinentResolver {
@@ -32,8 +33,9 @@ export class ContinentResolver {
 
   @Mutation(() => ContinentPresenter)
   async createContinent(
-    @Arg("data") dto: CreateContinentDto
+    @Arg("data") plain: CreateContinentDto
   ): Promise<ContinentPresenter> {
+    const dto = await validateInput(CreateContinentDto, plain);
     const input = toContinentInput(dto);
 
     const existing = await Continent.findOneBy({ name: input.name });
@@ -50,9 +52,11 @@ export class ContinentResolver {
   @Mutation(() => ContinentPresenter)
   async updateContinent(
     @Arg("id", () => Int) id: number,
-    @Arg("data") dto: UpdateContinentDto
+    @Arg("data") plain: UpdateContinentDto
   ): Promise<ContinentPresenter> {
+    const dto = await validateInput(UpdateContinentDto, plain);
     const input = toContinentUpdateInput(dto);
+
     const continent = await Continent.findOne({
       where: { id },
       relations: ["countries"],

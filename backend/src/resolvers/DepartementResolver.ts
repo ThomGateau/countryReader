@@ -4,15 +4,19 @@ import { Departement } from "../entities/Departement";
 import { DepartementFilterDto } from "../dto";
 import { toDepartementFilterInput } from "../inputs/DepartementInput";
 import { DepartementPresenter } from "../presenters";
+import { validateInput } from "../utils/validateInput";
 
 @Resolver(() => DepartementPresenter)
 export class DepartementResolver {
   @Query(() => [DepartementPresenter])
   async getAllDepartement(
     @Arg("filter", () => DepartementFilterDto, { nullable: true })
-    dto?: DepartementFilterDto
+    plain?: DepartementFilterDto
   ): Promise<DepartementPresenter[]> {
-    const filter = dto ? toDepartementFilterInput(dto) : {};
+    const filter = plain
+      ? toDepartementFilterInput(await validateInput(DepartementFilterDto, plain))
+      : {};
+
     const where: FindOptionsWhere<Departement> = {};
     if (filter.numero) where.numero = filter.numero;
     if (filter.region) where.region = filter.region;
@@ -25,7 +29,9 @@ export class DepartementResolver {
   }
 
   @Query(() => DepartementPresenter)
-  async getDepartementByNumero(@Arg("numero") numero: string): Promise<DepartementPresenter> {
+  async getDepartementByNumero(
+    @Arg("numero") numero: string
+  ): Promise<DepartementPresenter> {
     const normalized = numero.trim().toUpperCase();
     const departement = await Departement.findOneBy({ numero: normalized });
     if (!departement) {
