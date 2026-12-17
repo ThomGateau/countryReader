@@ -1,5 +1,5 @@
 import { plainToInstance, Type } from "class-transformer";
-import { Field, Int, ObjectType } from "type-graphql";
+import { Field, Float, Int, ObjectType } from "type-graphql";
 import { Country } from "../entities/Country";
 
 @ObjectType("ContinentSummary")
@@ -59,6 +59,33 @@ export class CountryPresenter {
   @Type(() => ContinentSummaryPresenter)
   continent: ContinentSummaryPresenter;
 
+  @Field(() => Float, { nullable: true })
+  latitude?: number | null;
+
+  @Field(() => Float, { nullable: true })
+  longitude?: number | null;
+
+  @Field(() => [String])
+  currencies: string[];
+
+  @Field(() => [String])
+  officialLanguages: string[];
+
+  @Field(() => [String])
+  religions: string[];
+
+  @Field(() => String, { nullable: true })
+  governmentType?: string | null;
+
+  @Field(() => String, { nullable: true })
+  headOfState?: string | null;
+
+  @Field(() => String, { nullable: true })
+  wikiSummary?: string | null;
+
+  @Field(() => String, { nullable: true })
+  wikiUrl?: string | null;
+
   /**
    * Transforme une entité en réponse API.
    *
@@ -78,6 +105,15 @@ export class CountryPresenter {
         id: country.continent.id,
         name: country.continent.name,
       },
+      latitude: country.latitude ?? null,
+      longitude: country.longitude ?? null,
+      currencies: country.currencies ?? [],
+      officialLanguages: country.officialLanguages ?? [],
+      religions: country.religions ?? [],
+      governmentType: country.governmentType ?? null,
+      headOfState: country.headOfState ?? null,
+      wikiSummary: country.wikiSummary ?? null,
+      wikiUrl: country.wikiUrl ?? null,
     });
   }
 

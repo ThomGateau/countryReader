@@ -19,6 +19,15 @@ interface RawCountry {
   continentName: string;
   specialStatus?: string | null;
   specialNote?: string | null;
+  latitude?: number | null;
+  longitude?: number | null;
+  currencies?: string[];
+  officialLanguages?: string[];
+  religions?: string[];
+  governmentType?: string | null;
+  headOfState?: string | null;
+  wikiSummary?: string | null;
+  wikiUrl?: string | null;
 }
 
 const DEPARTEMENTS_FILE = path.resolve(__dirname, "departements-france.json");
@@ -83,6 +92,27 @@ export const saveData = async () => {
 
     const specialStatus = item.specialStatus?.trim() || null;
     const specialNote = item.specialNote?.trim() || null;
+    const details = {
+      latitude: item.latitude ?? null,
+      longitude: item.longitude ?? null,
+      currencies: item.currencies ?? [],
+      officialLanguages: item.officialLanguages ?? [],
+      religions: item.religions ?? [],
+      governmentType: item.governmentType ?? null,
+      headOfState: item.headOfState ?? null,
+      wikiSummary: item.wikiSummary ?? null,
+      wikiUrl: item.wikiUrl ?? null,
+    };
+    const sameDetails = (country: Country) =>
+      (country.latitude ?? null) === details.latitude &&
+      (country.longitude ?? null) === details.longitude &&
+      (country.currencies ?? []).join("|") === details.currencies.join("|") &&
+      (country.officialLanguages ?? []).join("|") === details.officialLanguages.join("|") &&
+      (country.religions ?? []).join("|") === details.religions.join("|") &&
+      (country.governmentType ?? null) === details.governmentType &&
+      (country.headOfState ?? null) === details.headOfState &&
+      (country.wikiSummary ?? null) === details.wikiSummary &&
+      (country.wikiUrl ?? null) === details.wikiUrl;
 
     const existing = await Country.findOneBy({ code: item.code });
     if (!existing) {
@@ -93,6 +123,7 @@ export const saveData = async () => {
         capital: item.capital,
         specialStatus,
         specialNote,
+        ...details,
         continent,
       });
       await created.save();
@@ -103,14 +134,18 @@ export const saveData = async () => {
       existing.emoji !== item.emoji ||
       (existing.specialStatus ?? null) !== specialStatus ||
       (existing.specialNote ?? null) !== specialNote ||
-      existing.continent?.id !== continent.id
+      existing.continent?.id !== continent.id ||
+      !sameDetails(existing)
     ) {
-      existing.name = item.name;
-      existing.emoji = item.emoji;
-      existing.capital = item.capital;
-      existing.specialStatus = specialStatus;
-      existing.specialNote = specialNote;
-      existing.continent = continent;
+      Object.assign(existing, {
+        name: item.name,
+        emoji: item.emoji,
+        capital: item.capital,
+        specialStatus,
+        specialNote,
+        ...details,
+        continent,
+      });
       await existing.save();
       updated += 1;
     }

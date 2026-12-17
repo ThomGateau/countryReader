@@ -12,6 +12,8 @@ npm start          # http://localhost:8000
 
 Vérification des types : `npm run typecheck`.
 
+Pour rafraîchir les détails des pays (coordonnées, devise, langues, religions, gouvernance, chef d'État, résumé Wikipédia) : `npx ts-node enrichCountries.ts`, puis `npm run dataSave`.
+
 ## Organisation
 
 `dto` (entrée) → `inputs` → `entities` → `presenters` (sortie) → `resolvers` (orchestration).

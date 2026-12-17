@@ -49,6 +49,15 @@ export const GET_COUNTRY_BY_CODE = gql`
         id
         name
       }
+      latitude
+      longitude
+      currencies
+      officialLanguages
+      religions
+      governmentType
+      headOfState
+      wikiSummary
+      wikiUrl
     }
   }
 `;

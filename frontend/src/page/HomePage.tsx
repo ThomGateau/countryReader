@@ -55,11 +55,6 @@ export const HomePage = () => {
     [continents, countries]
   );
 
-  const activeContinentsCount = useMemo(
-    () => continentStats.filter((c) => c.countryCount > 0).length,
-    [continentStats]
-  );
-
   const filteredCountries = useMemo(() => {
     const query = searchQuery.trim().toLowerCase();
 
@@ -123,12 +118,6 @@ export const HomePage = () => {
           <div className="stat-pill">
             <span className="stat-value">{countries.length}</span>
             <span className="stat-label">Pays à réviser</span>
-          </div>
-          <div className="stat-pill">
-            <span className="stat-value">
-              {activeContinentsCount}/{continents.length}
-            </span>
-            <span className="stat-label">Continents actifs</span>
           </div>
         </div>
       </section>

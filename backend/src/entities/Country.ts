@@ -32,6 +32,33 @@ export class Country extends BaseEntity {
   @Column({ type: "text", nullable: true })
   specialNote?: string | null;
 
+  @Column({ type: "float", nullable: true })
+  latitude?: number | null;
+
+  @Column({ type: "float", nullable: true })
+  longitude?: number | null;
+
+  @Column({ type: "simple-array", nullable: true })
+  currencies?: string[];
+
+  @Column({ type: "simple-array", nullable: true })
+  officialLanguages?: string[];
+
+  @Column({ type: "simple-array", nullable: true })
+  religions?: string[];
+
+  @Column({ type: "varchar", nullable: true })
+  governmentType?: string | null;
+
+  @Column({ type: "varchar", nullable: true })
+  headOfState?: string | null;
+
+  @Column({ type: "text", nullable: true })
+  wikiSummary?: string | null;
+
+  @Column({ type: "varchar", nullable: true })
+  wikiUrl?: string | null;
+
   @ManyToOne(() => Continent, (continent) => continent.countries, {
     onDelete: "CASCADE",
     eager: true,

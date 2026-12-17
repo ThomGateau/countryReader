@@ -68,6 +68,30 @@ export const CountryDetailPage = () => {
     (c) => c.id !== country.id
   );
 
+  const { latitude, longitude, wikiUrl } = country;
+  const mapUrl =
+    latitude != null && longitude != null
+      ? `https://www.openstreetmap.org/export/embed.html?${new URLSearchParams({
+          bbox: `${longitude - 8},${latitude - 6},${longitude + 8},${latitude + 6}`,
+          layer: "mapnik",
+          marker: `${latitude},${longitude}`,
+        })}`
+      : null;
+
+  const factList = (label: string, values?: string[]) => (
+    <div className="fact-item">
+      <div className="fact-label">{label}</div>
+      <div className="fact-value">
+        {values?.slice(0, 3).join(", ") || "Non renseigné"}
+        {wikiUrl && values && values.length > 3 && (
+          <a className="fact-more" href={wikiUrl} target="_blank" rel="noreferrer">
+            voir plus ↗
+          </a>
+        )}
+      </div>
+    </div>
+  );
+
   return (
     <div>
       <RevisionTabs />
@@ -128,6 +152,68 @@ export const CountryDetailPage = () => {
             <div className="spec-value">{country.continent.name}</div>
           </div>
         </div>
+
+        <section className="detail-section">
+          <h2 className="detail-section-title">Emplacement sur la carte</h2>
+          {mapUrl ? (
+            <>
+              <iframe
+                className="map-frame"
+                title={`Carte de ${country.name}`}
+                src={mapUrl}
+                loading="lazy"
+              />
+              <a
+                className="map-link"
+                href={`https://www.openstreetmap.org/?mlat=${latitude}&mlon=${longitude}#map=4/${latitude}/${longitude}`}
+                target="_blank"
+                rel="noreferrer"
+              >
+                Ouvrir dans OpenStreetMap ↗
+              </a>
+            </>
+          ) : (
+            <p className="map-fallback">Position géographique non renseignée.</p>
+          )}
+        </section>
+
+        <section className="detail-section">
+          <h2 className="detail-section-title">Fiche pays</h2>
+          <div className="detail-facts">
+            {factList("Devise", country.currencies)}
+            {factList("Langues officielles", country.officialLanguages)}
+            {factList("Religions principales", country.religions)}
+            <div className="fact-item">
+              <div className="fact-label">Type de gouvernance</div>
+              <div className="fact-value">
+                {country.governmentType || "Non renseigné"}
+              </div>
+            </div>
+            <div className="fact-item">
+              <div className="fact-label">Chef d'État actuel</div>
+              <div className="fact-value">
+                {country.headOfState || "Non renseigné"}
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="detail-section">
+          <h2 className="detail-section-title">Le pays en quelques lignes</h2>
+          <p className="wiki-summary">
+            {country.wikiSummary || "Résumé non disponible."}
+          </p>
+          {wikiUrl && (
+            <a
+              className="wiki-link"
+              href={wikiUrl}
+              target="_blank"
+              rel="noreferrer"
+            >
+              Lire la page Wikipédia officielle ↗
+            </a>
+          )}
+        </section>
 
         {country.specialStatus && (
           <aside className="special-callout" aria-label="Mention spéciale">

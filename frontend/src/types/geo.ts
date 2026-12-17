@@ -15,6 +15,15 @@ export interface Country {
   specialStatus?: string | null;
   specialNote?: string | null;
   continent: ContinentSummary;
+  latitude?: number | null;
+  longitude?: number | null;
+  currencies?: string[];
+  officialLanguages?: string[];
+  religions?: string[];
+  governmentType?: string | null;
+  headOfState?: string | null;
+  wikiSummary?: string | null;
+  wikiUrl?: string | null;
 }
 
 export type CountrySummary = Omit<Country, "continent" | "specialNote">;
