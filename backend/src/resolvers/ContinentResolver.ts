@@ -1,49 +1,58 @@
 import { Arg, Int, Mutation, Query, Resolver } from "type-graphql";
 import { Continent } from "../entities/Continent";
-import { ContinentInput, UpdateContinentInput } from "../inputs/ContinentInputs";
+import { CreateContinentDto, UpdateContinentDto } from "../dto";
+import { toContinentInput, toContinentUpdateInput } from "../inputs/ContinentInput";
+import { ContinentPresenter } from "../presenters";
 
-@Resolver(Continent)
+@Resolver(() => ContinentPresenter)
 export class ContinentResolver {
-  @Query(() => [Continent])
-  async getAllContinent() {
-    return await Continent.find({
+  @Query(() => [ContinentPresenter])
+  async getAllContinent(): Promise<ContinentPresenter[]> {
+    const continents = await Continent.find({
       relations: ["countries"],
       order: { name: "ASC" },
     });
+    return ContinentPresenter.fromEntityList(continents);
   }
 
-  @Query(() => Continent)
-  async getContinentByName(@Arg("name") continentName: string) {
+  @Query(() => ContinentPresenter)
+  async getContinentByName(
+    @Arg("name") continentName: string
+  ): Promise<ContinentPresenter> {
     const name = continentName.trim();
-    return await Continent.findOneOrFail({
+    const continent = await Continent.findOne({
       where: { name },
       relations: ["countries"],
     });
+    if (!continent) {
+      throw new Error(`Continent "${name}" introuvable.`);
+    }
+    return ContinentPresenter.fromEntity(continent);
   }
 
-  @Mutation(() => Continent)
-  async createContinent(@Arg("data") newContinentData: ContinentInput) {
-    const name = newContinentData.name.trim();
-    if (!name) {
-      throw new Error("Le nom du continent est obligatoire.");
-    }
+  @Mutation(() => ContinentPresenter)
+  async createContinent(
+    @Arg("data") dto: CreateContinentDto
+  ): Promise<ContinentPresenter> {
+    const input = toContinentInput(dto);
 
-    const existing = await Continent.findOneBy({ name });
+    const existing = await Continent.findOneBy({ name: input.name });
     if (existing) {
-      throw new Error(`Le continent "${name}" existe déjà.`);
+      throw new Error(`Le continent "${input.name}" existe déjà.`);
     }
 
-    const newContinent = Continent.create({ name });
-    const result = await newContinent.save();
-    result.countries = [];
-    return result;
+    const continent = Continent.createFrom(input);
+    const saved = await continent.save();
+    saved.countries = [];
+    return ContinentPresenter.fromEntity(saved);
   }
 
-  @Mutation(() => Continent)
+  @Mutation(() => ContinentPresenter)
   async updateContinent(
     @Arg("id", () => Int) id: number,
-    @Arg("data") data: UpdateContinentInput
-  ) {
+    @Arg("data") dto: UpdateContinentDto
+  ): Promise<ContinentPresenter> {
+    const input = toContinentUpdateInput(dto);
     const continent = await Continent.findOne({
       where: { id },
       relations: ["countries"],
@@ -52,18 +61,15 @@ export class ContinentResolver {
       throw new Error(`Continent #${id} introuvable.`);
     }
 
-    if (data.name !== undefined) {
-      const name = data.name.trim();
-      if (!name) {
-        throw new Error("Le nom du continent ne peut pas être vide.");
-      }
-      const existing = await Continent.findOneBy({ name });
+    if (input.name !== undefined) {
+      const existing = await Continent.findOneBy({ name: input.name });
       if (existing && existing.id !== id) {
-        throw new Error(`Le continent "${name}" existe déjà.`);
+        throw new Error(`Le continent "${input.name}" existe déjà.`);
       }
-      continent.name = name;
+      continent.name = input.name;
     }
 
-    return await continent.save();
+    const saved = await continent.save();
+    return ContinentPresenter.fromEntity(saved);
   }
 }

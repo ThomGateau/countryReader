@@ -1,8 +1,8 @@
 import { Field, InputType } from "type-graphql";
-import { Country } from "../entities/Country";
 
+/** DTO d'entrée (brut) : données reçues du client pour créer un pays. */
 @InputType()
-export class CountryInput implements Partial<Country> {
+export class CreateCountryDto {
   @Field()
   name: string;
 
@@ -25,8 +25,9 @@ export class CountryInput implements Partial<Country> {
   continentName: string;
 }
 
+/** DTO d'entrée (brut) : données reçues du client pour modifier un pays. */
 @InputType()
-export class UpdateCountryInput implements Partial<CountryInput> {
+export class UpdateCountryDto implements Partial<CreateCountryDto> {
   @Field({ nullable: true })
   name?: string;
 

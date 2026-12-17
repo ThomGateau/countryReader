@@ -1,32 +1,36 @@
 import { Arg, Query, Resolver } from "type-graphql";
 import { FindOptionsWhere } from "typeorm";
 import { Departement } from "../entities/Departement";
-import { DepartementFilterInput } from "../inputs/DepartementInputs";
+import { DepartementFilterDto } from "../dto";
+import { toDepartementFilterInput } from "../inputs/DepartementInput";
+import { DepartementPresenter } from "../presenters";
 
-@Resolver(Departement)
+@Resolver(() => DepartementPresenter)
 export class DepartementResolver {
-  @Query(() => [Departement])
+  @Query(() => [DepartementPresenter])
   async getAllDepartement(
-    @Arg("filter", () => DepartementFilterInput, { nullable: true })
-    filter?: DepartementFilterInput
-  ) {
+    @Arg("filter", () => DepartementFilterDto, { nullable: true })
+    dto?: DepartementFilterDto
+  ): Promise<DepartementPresenter[]> {
+    const filter = dto ? toDepartementFilterInput(dto) : {};
     const where: FindOptionsWhere<Departement> = {};
-    if (filter?.numero?.trim()) {
-      where.numero = filter.numero.trim().toUpperCase();
-    }
-    if (filter?.region?.trim()) {
-      where.region = filter.region.trim();
-    }
+    if (filter.numero) where.numero = filter.numero;
+    if (filter.region) where.region = filter.region;
 
-    return await Departement.find({
+    const departements = await Departement.find({
       where,
       order: { numero: "ASC" },
     });
+    return DepartementPresenter.fromEntityList(departements);
   }
 
-  @Query(() => Departement)
-  async getDepartementByNumero(@Arg("numero") numero: string) {
+  @Query(() => DepartementPresenter)
+  async getDepartementByNumero(@Arg("numero") numero: string): Promise<DepartementPresenter> {
     const normalized = numero.trim().toUpperCase();
-    return await Departement.findOneByOrFail({ numero: normalized });
+    const departement = await Departement.findOneBy({ numero: normalized });
+    if (!departement) {
+      throw new Error(`Département "${normalized}" introuvable.`);
+    }
+    return DepartementPresenter.fromEntity(departement);
   }
 }

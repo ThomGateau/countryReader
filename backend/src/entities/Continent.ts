@@ -1,4 +1,3 @@
-import { Field, ObjectType } from "type-graphql";
 import {
   BaseEntity,
   Column,
@@ -8,18 +7,20 @@ import {
 } from "typeorm";
 import { Country } from "./Country";
 
-@ObjectType()
 @Entity()
 export class Continent extends BaseEntity {
-  @Field()
   @PrimaryGeneratedColumn()
   id: number;
 
-  @Field()
   @Column({ unique: true })
   name: string;
 
-  @Field(() => [Country])
   @OneToMany(() => Country, (country) => country.continent)
   countries: Country[];
+
+  static createFrom(input: { name: string }): Continent {
+    const continent = new Continent();
+    continent.name = input.name;
+    return continent;
+  }
 }

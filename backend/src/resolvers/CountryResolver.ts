@@ -1,143 +1,100 @@
 import { Arg, Int, Mutation, Query, Resolver } from "type-graphql";
 import { Country } from "../entities/Country";
 import { Continent } from "../entities/Continent";
-import { CountryInput, UpdateCountryInput } from "../inputs/CountryInputs";
+import { CreateCountryDto, UpdateCountryDto } from "../dto";
+import { toCountryInput, toCountryUpdateInput } from "../inputs/CountryInput";
+import { CountryPresenter } from "../presenters";
 
-const COUNTRY_CODE = /^[A-Z]{2,3}$/;
-
-@Resolver(Country)
+@Resolver(() => CountryPresenter)
 export class CountryResolver {
-  @Query(() => [Country])
-  async getallCountries() {
-    return await Country.find({ order: { name: "ASC" } });
+  @Query(() => [CountryPresenter])
+  async getallCountries(): Promise<CountryPresenter[]> {
+    const countries = await Country.find({ order: { name: "ASC" } });
+    return CountryPresenter.fromEntityList(countries);
   }
 
-  @Query(() => Country)
-  async getCountryByCode(@Arg("code") codeData: string) {
-    const code = codeData.trim().toUpperCase();
-    return await Country.findOneByOrFail({ code });
+  @Query(() => CountryPresenter)
+  async getCountryByCode(@Arg("code") codeData: string): Promise<CountryPresenter> {
+    const code = Country.normalizeCode(codeData);
+    const country = await Country.findOneBy({ code });
+    if (!country) {
+      throw new Error(`Aucun pays trouvé avec le code "${code}".`);
+    }
+    return CountryPresenter.fromEntity(country);
   }
 
-  @Query(() => [Country])
-  async getCountriesByContinent(@Arg("continentName") continentName: string) {
-    return await Country.find({
-      where: {
-        continent: {
-          name: continentName.trim(),
-        },
-      },
+  @Query(() => [CountryPresenter])
+  async getCountriesByContinent(
+    @Arg("continentName") continentName: string
+  ): Promise<CountryPresenter[]> {
+    const countries = await Country.find({
+      where: { continent: { name: continentName.trim() } },
       order: { name: "ASC" },
     });
+    return CountryPresenter.fromEntityList(countries);
   }
 
-  @Mutation(() => Country)
-  async createCountry(@Arg("data") newCountryData: CountryInput) {
-    const name = newCountryData.name.trim();
-    const code = newCountryData.code.trim().toUpperCase();
-    const emoji = newCountryData.emoji.trim();
-    const capital = newCountryData.capital.trim();
-    const continentName = newCountryData.continentName.trim();
+  @Mutation(() => CountryPresenter)
+  async createCountry(@Arg("data") dto: CreateCountryDto): Promise<CountryPresenter> {
+    const input = toCountryInput(dto);
 
-    if (!name || !code || !emoji || !capital || !continentName) {
-      throw new Error("Tous les champs du pays sont obligatoires.");
-    }
-    if (!COUNTRY_CODE.test(code)) {
-      throw new Error("Le code pays doit contenir 2 ou 3 lettres (ex: FR).");
-    }
-
-    const existing = await Country.findOneBy({ code });
+    const existing = await Country.findOneBy({ code: input.code });
     if (existing) {
       throw new Error(
-        `Un pays avec le code "${code}" existe déjà (${existing.name}).`
+        `Un pays avec le code "${input.code}" existe déjà (${existing.name}).`
       );
     }
 
-    const continent = await Continent.findOneByOrFail({ name: continentName });
+    const continent = await Continent.findOneBy({ name: input.continentName });
     if (!continent) {
-      throw new Error(`Continent "${continentName}" introuvable.`);
+      throw new Error(`Continent "${input.continentName}" introuvable.`);
     }
 
-    const newCountry = Country.create({
-      name,
-      code,
-      emoji,
-      capital,
-      specialStatus: newCountryData.specialStatus?.trim() || null,
-      specialNote: newCountryData.specialNote?.trim() || null,
-      continent,
-    });
-    return await newCountry.save();
+    const country = Country.createFrom({ ...input, continent });
+    const saved = await country.save();
+    return CountryPresenter.fromEntity(saved);
   }
 
-  @Mutation(() => Country)
+  @Mutation(() => CountryPresenter)
   async updateCountry(
     @Arg("id", () => Int) id: number,
-    @Arg("data") data: UpdateCountryInput
-  ) {
+    @Arg("data") dto: UpdateCountryDto
+  ): Promise<CountryPresenter> {
+    const input = toCountryUpdateInput(dto);
     const country = await Country.findOneBy({ id });
     if (!country) {
       throw new Error(`Pays #${id} introuvable.`);
     }
 
-    if (data.name !== undefined) {
-      const name = data.name.trim();
-      if (!name) {
-        throw new Error("Le nom du pays ne peut pas être vide.");
-      }
-      country.name = name;
-    }
+    if (input.name !== undefined) country.name = input.name;
 
-    if (data.code !== undefined) {
-      const code = data.code.trim().toUpperCase();
-      if (!COUNTRY_CODE.test(code)) {
-        throw new Error("Le code pays doit contenir 2 ou 3 lettres (ex: FR).");
-      }
-      const existing = await Country.findOneBy({ code });
+    if (input.code !== undefined) {
+      const existing = await Country.findOneBy({ code: input.code });
       if (existing && existing.id !== id) {
-        throw new Error(`Un autre pays utilise déjà le code "${code}".`);
+        throw new Error(`Un autre pays utilise déjà le code "${input.code}".`);
       }
-      country.code = code;
+      country.code = input.code;
     }
 
-    if (data.emoji !== undefined) {
-      const emoji = data.emoji.trim();
-      if (!emoji) {
-        throw new Error("L'emoji du drapeau ne peut pas être vide.");
-      }
-      country.emoji = emoji;
-    }
+    if (input.emoji !== undefined) country.emoji = input.emoji;
+    if (input.capital !== undefined) country.capital = input.capital;
+    if (input.specialStatus !== undefined) country.specialStatus = input.specialStatus;
+    if (input.specialNote !== undefined) country.specialNote = input.specialNote;
 
-    if (data.capital !== undefined) {
-      const capital = data.capital.trim();
-      if (!capital) {
-        throw new Error("La capitale ne peut pas être vide.");
-      }
-      country.capital = capital;
-    }
-
-    if (data.specialStatus !== undefined) {
-      country.specialStatus = data.specialStatus?.trim() || null;
-    }
-
-    if (data.specialNote !== undefined) {
-      country.specialNote = data.specialNote?.trim() || null;
-    }
-
-    if (data.continentName !== undefined) {
-      const continent = await Continent.findOneBy({
-        name: data.continentName.trim(),
-      });
+    if (input.continentName !== undefined) {
+      const continent = await Continent.findOneBy({ name: input.continentName });
       if (!continent) {
-        throw new Error(`Continent "${data.continentName}" introuvable.`);
+        throw new Error(`Continent "${input.continentName}" introuvable.`);
       }
       country.continent = continent;
     }
 
-    return await country.save();
+    const saved = await country.save();
+    return CountryPresenter.fromEntity(saved);
   }
 
   @Mutation(() => Boolean)
-  async deleteCountry(@Arg("id", () => Int) id: number) {
+  async deleteCountry(@Arg("id", () => Int) id: number): Promise<boolean> {
     const country = await Country.findOneBy({ id });
     if (!country) {
       throw new Error(`Pays #${id} introuvable.`);
